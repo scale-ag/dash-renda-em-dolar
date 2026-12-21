@@ -341,7 +341,7 @@ function funnelSteps(t, tp){
     ['Cliques', intf(t.cl), [['CPC',brl(d.cpc)],['CTR',pct(d.ctr)]], 'cl', '--c1', deltaBadge(t.cl, P('cl'), 'cl')],
     ['Page Views', intf(t.pv), [['CPV',brl(d.cpv)],['CR',pct(d.cr)]], 'pv', '--c4', deltaBadge(t.pv, P('pv'), 'pv')],
     ['Checkouts', intf(t.ck), [['Custo IC',brl(d.cpic)],['Tx Checkout',pct(d.vischk)]], 'ck', '--c3', deltaBadge(t.ck, P('ck'), 'ck')],
-    ['Vendas', intf(t.vendas), [['CAC',brl(d.cac),'cac'],['Tx de Compra',pct(d.convchk)]], 'vendas', '--c7', deltaBadge(t.vendas, P('vendas'), 'vendas')],
+    ['Vendas', intf(t.vendas), [['CAC',brl(d.cac),'cac'],['Tx de Compra',pct(d.convchk)]].concat(t.vendasM!==t.vendas?[['Vendas Meta',intf(t.vendasM)]]:[]), 'vendas', '--c7', deltaBadge(t.vendas, P('vendas'), 'vendas')],
     ['Faturamento', brl(t.fat), [['ROAS',roasf(d.roas),'roas'],['Ticket Médio',brl(d.ticket)]], 'fat', '--heat-fat', deltaBadge(t.fat, P('fat'), 'fat')],
   ];
 }
